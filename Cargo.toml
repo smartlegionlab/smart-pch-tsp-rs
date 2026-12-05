@@ -1,6 +1,6 @@
 [package]
 name = "smart-pch-tsp"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["Alexander Suvorov (smartlegionlab) <smartlegionlab@gmail.com>"]
 description = "Universal TSP path improver using PCH (Position-Candidate-Hypothesis) paradigm with statistical path synthesis."
